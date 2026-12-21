@@ -20,7 +20,7 @@ $xamlInput = @'
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:install"
         mc:Ignorable="d"
-        Title="Microsoft Office Installation Tool - https://janakcybercafe.com" ResizeMode="NoResize" WindowStartupLocation="CenterScreen" Icon="https://raw.githubusercontent.com/janakcybercafe/setup/refs/heads/main/files/images.png" Width="1140" Height="522">
+        Title="Microsoft Office Installation Tool - https://janakcybercafe.com" ResizeMode="NoResize" WindowStartupLocation="CenterScreen" Icon="https://raw.githubusercontent.com/janakcybercafe/MsOffice/refs/heads/main/files/images.png" Width="1140" Height="522">
     <Grid Margin="0,0,0,-6">
         <GroupBox x:Name="groupBoxMicrosoftOffice" Header="Select a product to install:" BorderBrush="#FF164A69" Margin="125,10,0,0" Height="448" Width="986" FontFamily="Consolas" FontSize="11" HorizontalAlignment="Left" VerticalAlignment="Top">
             <Canvas HorizontalAlignment="Left" VerticalAlignment="Top">
@@ -167,11 +167,11 @@ $xamlInput = @'
     }
 
 # Download links
-    $uri            = "https://github.com/janakcybercafe/setup/raw/refs/heads/main/files/setup.exe"
-    $uri2013        = "https://github.com/janakcybercafe/setup/raw/refs/heads/main/files/bin2013.exe"
-    $uri2016        = "https://github.com/janakcybercafe/setup/raw/refs/heads/main/files/setup.exe"
-    $uninstall      = "https://github.com/janakcybercafe/setup/raw/refs/heads/main/files/setup.exe"
-    $removeAllXML   = 'https://raw.githubusercontent.com/janakcybercafe/setup/refs/heads/main/files/configuration.xml'
+    $uri            = "https://github.com/janakcybercafe/MsOffice/raw/refs/heads/main/files/setup.exe"
+    $uri2013        = "https://github.com/janakcybercafe/MsOffice/raw/refs/heads/main/files/bin2013.exe"
+    $uri2016        = "https://github.com/janakcybercafe/MsOffice/raw/refs/heads/main/files/setup.exe"
+    $uninstall      = "https://github.com/janakcybercafe/MsOffice/raw/refs/heads/main/files/setup.exe"
+    $removeAllXML   = 'https://raw.githubusercontent.com/janakcybercafe/MsOffice/refs/heads/main/files/configuration.xml'
 
 # Prepiaration for download and install
     function PreparingOffice {

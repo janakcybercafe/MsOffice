@@ -13,7 +13,7 @@ Use the script with PowerShell (Terminal)
 ```
 
 ## Features
-![App Screenshot](https://raw.githubusercontent.com/janakcybercafe/setup/refs/heads/main/files/install_office.png)
+![App Screenshot](https://raw.githubusercontent.com/janakcybercafe/MsOffice/refs/heads/main/files/install_office.png)
 
 - Supports the installation of all Microsoft Office editions (Office 2013 and later).
 - Supports downloading and installing both 32-bit and 64-bit versions of Office.
@@ -25,7 +25,7 @@ Use the script with PowerShell (Terminal)
 
 ## Screenshots
 
-![App Screenshot](https://raw.githubusercontent.com/janakcybercafe/setup/refs/heads/main/files/office_install.gif)
+![App Screenshot](https://raw.githubusercontent.com/janakcybercafe/MsOffice/refs/heads/main/files/office_install.gif)
 
 
 ## About

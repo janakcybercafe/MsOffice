@@ -20,7 +20,7 @@ $xamlInput = @'
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:download"
         mc:Ignorable="d"
-        Title="Microsoft Office Download Tool - janakcybercafe.com" ResizeMode="NoResize" WindowStartupLocation="CenterScreen" Icon="https://raw.githubusercontent.com/janakcybercafe/setup/refs/heads/main/files/images.png" Width="1140" Height="485">
+        Title="Microsoft Office Download Tool - janakcybercafe.com" ResizeMode="NoResize" WindowStartupLocation="CenterScreen" Icon="https://raw.githubusercontent.com/janakcybercafe/MsOffice/refs/heads/main/files/images.png" Width="1140" Height="485">
     <Grid Margin="0,0,0,-6">
         <GroupBox x:Name="groupBoxMicrosoftOffice" Header="Select an Office edition:" BorderBrush="#FF164A69" Margin="125,10,0,0" Height="423" Width="986" FontFamily="Roboto" FontSize="11" HorizontalAlignment="Left" VerticalAlignment="Top">
             <Canvas HorizontalAlignment="Left" VerticalAlignment="Top">
@@ -93,7 +93,7 @@ $xamlInput = @'
                 <TextBox x:Name="textBox1" TextWrapping="Wrap" Text="(*) Default download Office 64-bit with English language." Canvas.Top="338" FontSize="10.5" BorderBrush="{x:Null}" Background="{x:Null}" HorizontalAlignment="Center" VerticalAlignment="Top" Canvas.Left="-3" Margin="0,2,0,2" Padding="0,0,0,2"/>
                 <TextBox x:Name="textBox3" TextWrapping="Wrap" Text="(*) The downloaded installer will be saved on the Desktop." Canvas.Top="362" FontSize="10.5" BorderBrush="{x:Null}" Background="{x:Null}" HorizontalAlignment="Center" VerticalAlignment="Top" Canvas.Left="-3" Padding="0,0,0,2"/>
                 <TextBox x:Name="textBox5" TextWrapping="Wrap" Text="(*) Copyright:" Canvas.Top="384" FontSize="10.5" BorderBrush="{x:Null}" Background="{x:Null}" Canvas.Left="-3" HorizontalAlignment="Center" VerticalAlignment="Top" Padding="0,0,0,2"/>
-                <Image x:Name="image" Height="81" Width="78" Canvas.Left="40" Canvas.Top="136" Source="https://raw.githubusercontent.com/janakcybercafe/setup/refs/heads/main/files/images.png" HorizontalAlignment="Center" VerticalAlignment="Top" Visibility="Hidden"/>
+                <Image x:Name="image" Height="81" Width="78" Canvas.Left="40" Canvas.Top="136" Source="https://raw.githubusercontent.com/janakcybercafe/MsOffice/refs/heads/main/files/images.png" HorizontalAlignment="Center" VerticalAlignment="Top" Visibility="Hidden"/>
                 <Rectangle Height="306" Stroke="#FF1B0F0F" Width="150" UseLayoutRounding="True" RadiusX="5" RadiusY="5" Canvas.Top="20" HorizontalAlignment="Left" Canvas.Left="156" VerticalAlignment="Top"/>
                 <Label x:Name="Label2024" Content="Office 2024" FontWeight="Bold" Background="#FFE2820E" Foreground="White" Padding="8,4,8,4" Canvas.Left="170" HorizontalAlignment="Left" Canvas.Top="8" VerticalAlignment="Top"/>
                 <RadioButton VerticalContentAlignment="Center" x:Name="radioButton2024Pro" Content="Professional" Canvas.Top="39" Canvas.Left="170" HorizontalAlignment="Center" VerticalAlignment="Top"/>
@@ -165,9 +165,9 @@ $xamlInput = @'
     $Link1.Add_PreviewMouseDown({[system.Diagnostics.Process]::start('https://janakcybercafe.com')})
 
 # Download links
-    $uri            = "https://github.com/janakcybercafe/setup/raw/refs/heads/main/files/setup.exe"
-    $uri2013        = "https://github.com/janakcybercafe/setup/raw/refs/heads/main/files/bin2013.exe"
-    $uri2016        = "https://github.com/janakcybercafe/setup/raw/refs/heads/main/files/setup.exe"
+    $uri            = "https://github.com/janakcybercafe/MsOffice/raw/refs/heads/main/files/setup.exe"
+    $uri2013        = "https://github.com/janakcybercafe/MsOffice/raw/refs/heads/main/files/bin2013.exe"
+    $uri2016        = "https://github.com/janakcybercafe/MsOffice/raw/refs/heads/main/files/setup.exe"
 
 # Prepiaration for download
     function PreparingOffice {

@@ -47,7 +47,7 @@ export function RepoExplorer({
               Recreated Repository
             </h2>
             <p className="mt-1.5 text-sm text-slate-600 max-w-2xl">
-              Full <code className="rounded bg-slate-100 px-1.5 py-0.5 text-xs text-slate-800">janakcybercafe/office-setup</code> repository ready to push to GitHub or upload directly to your domain hosting.
+              Full <code className="rounded bg-slate-100 px-1.5 py-0.5 text-xs text-slate-800">janakcybercafe/MsOffice</code> repository ready to push to GitHub or upload directly to your domain hosting.
             </p>
           </div>
 
@@ -73,7 +73,7 @@ export function RepoExplorer({
             className="border-b border-slate-200 bg-slate-50 lg:border-b-0 lg:border-r"
           >
             <div className="border-b border-slate-200 px-4 py-2.5 text-xs font-semibold text-slate-700">
-              janakcybercafe / office-setup
+              janakcybercafe / MsOffice
             </div>
             <ul className="divide-y divide-slate-200/70">
               {files.map((file) => {

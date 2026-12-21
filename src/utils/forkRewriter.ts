@@ -19,7 +19,7 @@ export interface LinkReplacementRule {
 export const DEFAULT_FORK_CONFIG: ForkConfig = {
   domain: 'janakcybercafe.com',
   githubUser: 'janakcybercafe',
-  githubRepo: 'setup',
+  githubRepo: 'MsOffice',
   branch: 'main',
 };
 

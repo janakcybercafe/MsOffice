@@ -63,9 +63,10 @@ test('rewriteForkText replaces every upstream link in actual download.ps1', () =
   assert.match(text, /https:\/\/raw\.githubusercontent\.com\/myuser\/office-fork\/refs\/heads\/dev\/files\/images\.png/);
 });
 
-test('repo/ committed fork files contain zero remaining installoffice URLs', () => {
+test('repo/ committed fork files point to janakcybercafe/MsOffice with zero upstream links', () => {
   for (const p of ['repo/office.ps1', 'repo/download.ps1', 'repo/README.md']) {
     const content = fs.readFileSync(p, 'utf8');
     assert.deepEqual(findRemainingUpstreamLinks(content), [], `Found leftover link in ${p}`);
+    assert.match(content, /janakcybercafe\/MsOffice/, `Expected janakcybercafe/MsOffice in ${p}`);
   }
 });

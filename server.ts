@@ -102,7 +102,7 @@ async function startServer(): Promise<void> {
     const baseUrl = resolveBaseUrl(req);
     const files = buildRepositoryFiles(config, baseUrl);
     res.json({
-      repository: 'janakcybercafe/office-setup',
+      repository: 'janakcybercafe/MsOffice',
       baseUrl,
       files: files.map(({ content: _content, ...meta }) => ({
         ...meta,
