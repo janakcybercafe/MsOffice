@@ -1,0 +1,6 @@
+{
+  "name": "Janak Cyber Cafe Office Setup",
+  "description": "PowerShell deployment portal and Office Deployment Tool (ODT) configurator for Janakcybercafe.com supporting Microsoft 365 and Office 2016–2024.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
